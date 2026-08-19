@@ -1,0 +1,2 @@
+*.md linguist-documentation
+watcher2.py linguist-language=Python
